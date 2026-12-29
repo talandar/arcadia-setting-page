@@ -1,4 +1,4 @@
-For many years, the continental government of [[Celestia]] has been dysfunctional, if not outright impotent.  The government was a two house, unelected parliament where both houses needed to agree in order for legislation to pass.  The two houses, having entirely different desires for the country, squabbled and passed nothing.
+For many years, the continental government of [[Celestia]] has been dysfunctional, if not outright impotent.  The government was a two house, un-elected parliament where both houses needed to agree in order for legislation to pass.  The two houses, having entirely different desires for the country, squabbled and passed nothing.
 
 This was, for obvious reasons, upsetting to the people of Celestia.  Civic works went uncompleted, taxes went "missing" or were misspent, and the cities and towns of Celestia largely had to make due on their own. 
 
@@ -13,6 +13,6 @@ From there, a loose organization began forming calling themselves the People's R
 
 Violence in the last several years has seen most of The Circle either fleeing Celestia entirely or being killed by the People's Rebellion after they showed a lack of contrition or willingness to cede power.  The Assembly, for it's part, has been much more reasonable about their interactions with the PR, but even so, several small skirmishes and one prominent assassination of a high cleric of [[Pyros]] has kept the Assembly from claiming a bloodless transfer of power.
 
-As the Rebellion winds down, Celestia is in shambles.  The People's Rebellion is set up for guerilla warfare, not governance, and they have been unable to form a national coalition that looks like it might lead to a true government.  The churches, which people would usually turn to for guidance have either made a statement of noninvolvement with future governance, or are part of the ongoing problem.  Occasionally, a particularly powerful member of The Circle will reappear and attempt to stage a coup or take over as a dictator, often starting by "removing" the currently most viable leader from the PR.
+As the Rebellion winds down, Celestia is in shambles.  The People's Rebellion is set up for guerrilla warfare, not governance, and they have been unable to form a national coalition that looks like it might lead to a true government.  The churches, which people would usually turn to for guidance have either made a statement of noninvolvement with future governance, or are part of the ongoing problem.  Occasionally, a particularly powerful member of The Circle will reappear and attempt to stage a coup or take over as a dictator, often starting by "removing" the currently most viable leader from the PR.
 
-It is likely things will get worse, before they get better.
+It is likely things will get worse before they get better.

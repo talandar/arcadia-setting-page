@@ -1,4 +1,4 @@
-Brunhild is a continent where the surface is constantly blasted by lightning, resulting in the clans of Dwarves and Polder here bunkering down in sprawling cavern cities dug out of the rock of the continent.  Within, they research, and brew, and drink, and generally push the overall level of technological innovation of Arcadia forward, one explosion at a time.
+Brunhild is a continent where the surface is constantly blasted by lightning, resulting in the clans of Dwarves and Polder here building downwards - constructing sprawling cavern cities dug out of the rock of the continent.  Within, they research, and brew, and drink, and generally push the overall level of technological innovation of Arcadia forward, one explosion at a time.
 
 | Basic Stats           |                                      |
 | --------------------- | ------------------------------------ |
@@ -25,12 +25,14 @@ Brunhild has a two-level representative democracy system. Towns, Villages, Citie
 Brunhild's Military is a "Purely Defensive Force" to hear the Great Council speak of it.  Brunhild's cities, being almost uniformly underground, are extremely defensible, and the people in general have very little appetite for fighting.  The force of Brunhild is significantly smaller than those of most other countries, but more elite, and their war-airships have more firepower and are better armored than those built elsewhere.
 
 ### Religion
-[[Artrix]] is the most worshipped of the major gods here, their portfolio of learning and magic fitting well with the enthusiastic researchers of Brunhild.
+[[Artrix]] is the most worshiped of the major gods here, their portfolio of learning and magic fitting well with the enthusiastic researchers of Brunhild.
 
 
 ### Agriculture & Industry
 
-Brunhild's Industry is primarily based on chargestone - the production and charging of it, and the subsequent use of it to power complex, powerful machines. Chargestone acts quite a bit like a battery, allowing electric engines, powerful new types of weapons, and other impressive new technologies. The export of chargestones is profitable, but limited, as the government wishes to ensure that Brunhild retains the competitive advantage of cheap, easy electrical power. Powered by the chargestone, Brunhild is a technological powerhouse, creating impressive new kinds of weapons, ships, and devices to make life easier. Brunhild's minor industries are metals and alcohol. The rocky, mountainous terrain holds significant deposits of some rare metals, Adamantine and Mithril, plus the more valuable base metals, like Silver and Gold, and the people of Brunhild are avid brewers. Some of the best drinks in the world are brewed here.
+Brunhild's Industry is primarily based on chargestone - the production and charging of it, and the subsequent use of it to power complex, powerful machines. Chargestone acts quite a bit like a battery, allowing electric engines, powerful new types of weapons, and other impressive new technologies. The export of chargestones is profitable, but limited, as the government wishes to ensure that Brunhild retains the competitive advantage of cheap, easy electrical power. Powered by the chargestone, Brunhild is a technological powerhouse, creating impressive new kinds of weapons, ships, and devices to make life easier. 
+
+Brunhild's minor industries are metals and alcohol. The rocky, mountainous terrain holds significant deposits of some rare metals, Adamantine and Mithril, plus the more valuable base metals, like Silver and Gold.  Additionally, the people of Brunhild are avid brewers. Some of the best drinks in the world are brewed here.
 
 ### Education
 
@@ -38,4 +40,4 @@ Brunhild's strong social support systems ensure a high level of education is ava
 
 ### Technological Level
 
-One of the most technologically advanced countries in Arcadia, Brunhild holds a monopolistic edge on chargestone, and therefore, electrically powered conveniences.  Although many of the most popular chargestone tools are replicable with [[Crystal Ritual]] magic, the chargestone version is simpler and easier for the average person to use.
+One of the most technologically advanced countries in Arcadia, Brunhild holds a monopolistic edge on chargestone, and therefore, electrically powered conveniences.  Although many of the most popular chargestone tools can be duplicated with [[Crystal Ritual]] magic, the chargestone version is simpler and easier for the average person to use.

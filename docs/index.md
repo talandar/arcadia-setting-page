@@ -4,7 +4,7 @@ First, an [[above the table note]] on the setting.  Not required reading, but ma
 
 This is a work in progress. More Pages and links to those pages will appear over time
 
-Arcadia has a reasonably deep [[Arcadian Timeline|Timeline]] of events, and a simple [[Arcadian Calendar|Calendar System]].  Religion on arcadia is described in [[The Gods]]
+Arcadia has a reasonably deep [[Arcadian Timeline|Timeline]] of events, and a simple [[Arcadian Calendar|Calendar System]].  Religion on Arcadia is described in [[The Gods]]
 
 ## The Floating Continents
 Ten large floating continents hover over a [[Void Below]], each elementally charged.  [[Airship]]s are the only way of travel between continents.
@@ -33,7 +33,7 @@ Brunhild is a prosperous, technologically advanced country that thrives under ne
 - **Terrain:** Grasslands, Woodlands  
 - **Government:** in flux
 
-Celestia is the country of the gods and of religion. One of the more metropolitan countries, people of all types live here, including what many would term the "monstrous" races.  Currently in the midst of a revolution, the political situation, especially in the capital, is tenuous. People here live primarily in wattle and daub houses, though stone or log houses are not uncommon in the wilds.
+Celestia is the country of the gods and of religion. One of the more metropolitan countries, people of all types live here, including what many would term the "monstrous" races.  Currently in the midst of the [[People's Rebellion]], the political situation, especially in the capital, is tenuous. People here live primarily in wattle and daub houses, though stone or log houses are not uncommon in the wilds.
 
 ### [[Frostlands]] 
 - **Element**: Cold
@@ -42,7 +42,7 @@ Celestia is the country of the gods and of religion. One of the more metropolita
 - **Terrain:** Tundra, Glacier, Ice
 - **Government:** Tribal, loosely associated
 
-The frostlands are made up of not so much islands as glaciers or icebergs.  The blue icy elemental crystal causes nearly constant snowfall in the frostlands, snow that almost never melts.  This accumulation requires the people of these lands to have to take significant action in order to keep from being inundated.  Only recently have the tribes of the frostlands began unifying under the banner of one [[Hadren Greyscale]], a Dragon Knight of advanced age and wisdom.  Homes and buildings in the Frostlands are primarily wooden construction, with leather or hide wrappings to keep the heat in.
+The frostlands are made up of not so much islands as glaciers or icebergs.  The blue icy elemental crystal causes nearly constant snowfall in the frostlands, snow that almost never melts.  This accumulation requires the people of these lands to have to take significant action in order to keep from being inundated.  Only recently have the tribes of the frostlands began unifying under a single banner.  Homes and buildings in the Frostlands are primarily wooden construction, with leather or hide wrappings to keep the heat in.
 
 ### [[Hollows]]
 - **Element**: Psychic
@@ -70,6 +70,7 @@ Pyrrhus is a mountainous, desert island with a large, active volcano at the cent
 - **Government:** Constitutionally Limited Monarchy
 
 Silvius is a dense jungle, full of predatory animals, poisonous and carnivorous plants, and a thriving society of wode elves. The crystal powering Silvius taints the land with poison, requiring innovative farming techniques from the Silvian People to produce safe food. It is here that [[floatwood]], a light, strong material used mainly in airship construction is found in great quantities, giving Silvius a strong trade position and relatively powerful navy. The people here live in tree houses above the jungle floor, in great cities connected by bridges and ladders.
+
 ### [[Thellonde]]
 - **Element**: Corruption
 - **Associated Color**: Black
@@ -96,34 +97,3 @@ The Thundering Storm is a vast area of cyclones, high winds, flying debris, and 
 - **Government:** Representative Democracy
 
 A quirk of physics caused by the elemental crystal at the center of Xelsoan allows the people here to create perpetual energy machines. This has led to a technological revolution here, with effectively free mechanical energy being used to power everything from water pumps to mechanical guardians. Xelsoan is a metropolitan place - probably the most well-mixed country in all of Arcadia, and practically every even semi-civilized race is represented here. This mixing of people, ideas, and plentiful energy has allowed Xelsoan to be one of the most socially and technologically advanced countries in Arcadia.  
-
-## The People
-In the Arcadian setting, some Ancestries have slightly different lore than as written in the **Draw Steel: Heroes** book.  Additionally, there are some extra Ancestries that one could choose.
-
-### [[Devil]]
-Largely as default.  There are enough Devils on Arcadia that are second, third, or later generation native Arcadians that most people do not assume a given Devil has any connection to the [[Seven Cities of Hell]].  Found all throughout Arcadia.
-### Dragon Knight ([[Dragonkin]])
-Rather than a result of a ritual, Dragonkin are a normal, if slowly breeding species.  Mostly isolated to the [[Frostlands]], many Arcadians go their whole life without seeing a Dragonkin.
-### [[Dwarf]]
-As book default.  Found primarily in Brunhild, and Pyrrhus
-### [[Wode Elf]]
-Largely as book default.  In modern times, the Wode Elves of [[Silvius]] are no longer reclusive or known for 'snatching children'.  
-### [[High Elf]]
-Associated primarily with [[Thellonde]], the high elves of Arcadia are the originators of the ritual capable of creation of [[Deathless]].  
-### [[Hakaan]]
-Largely as written.  Found primarily in the Frostlands
-### [[Humans]]
-As written.  Found Everywhere.
-### [[Memonek]]
-Mostly as written, but extremely rare.  The Memonek were unknown a century ago, but have been appearing with more and more frequency.  Often appear in Arcadia proper because they were sent on a specific quest by "higher beings"
-### [[Orc]]
-Largely as written.  Orcs are a people in diaspora, forming communities within all the various countries. Once leaders of the [[Baranthean Empire]], before it's fall.
-### [[Polder]]
-Polder are not as well integrated in human societies, being more closely intertwined with dwarfish society.  There are Polder groups everywhere, but the largest is in Brunhild, followed closely by Pyrrhus.
-### [[Revenant]] (but also [[Deathless]])
-A true Revenant is rare, but do exist in Arcadia.  Significantly more common are the Deathless of Thellonde, which are commonly "created" by ritual by the government there.  See the Deathless page for details.  Both use the same ancestry rules.  Deathless from ancestries that are not High Elfs are rare.
-### [[Time Raider]]
-Time Raiders are currently unknown on Arcadia, though there are a few places they could appear.  If you wish to play a Time Raider, ask!
-
-### [[Catfolk]]
-The Catfolk of Arcadia are known for their shrewd business sense and are most commonly found in [[Xelsoan]].  Lacking an official ancestry, one interested in playing a Catfolk will require some homebrew.

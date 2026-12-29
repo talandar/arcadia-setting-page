@@ -1,4 +1,4 @@
-Thellonde is a powerful elvish kingdom that lives in a land where the dead occasionally rise from their graves if not properly handled. The people here are known as skilled craftsmen and artists. Thellonde claims to have "conquered death", with the ritual that allows them to raise the honored dead as [[Deathless]].  These deathless retain their personality and selves, but do not age. Thellonde can raise a significant army at a moments notice though the use of these deathless, making them possibly the most militarily powerful nation in Arcadia.
+Thellonde is a powerful elvish kingdom that lives in a land where the dead occasionally rise from their graves if not properly handled. The people here are known as skilled craftsmen and artists. Thellonde claims to have "conquered death", with the ritual that allows them to raise the honored dead as [[Deathless]].  These deathless retain their personality and selves, but do not age. Thellonde has a large standing army of Deathless soldiers, making them possibly the most militarily powerful nation in Arcadia.
 
 | Basic Stats           |                                |
 | --------------------- | ------------------------------ |
@@ -19,9 +19,9 @@ Thellonde is a hereditary monarchy, with a ruling bloodline unbroken for centuri
 
 ### Military
 
-The Fist of Thellonde is likely the most powerful single military force on Arcadia, as they are able to draw upon significant deathless reserves within days of battle breaking out.  Beneath the capitol of [[Highmount]], there is an enormous crypt complex, where there reside thousands of inert Deathless, who have taken the "Black Shard" option. Technically, the military has no political power, and receives orders from the monarchy directly, but they do have significant social influence.
+The Fist of Thellonde is likely the most powerful single military force on Arcadia, as they are able to draw upon a significant deathless reserve force.  Beneath the capitol of [[Highmount]], there is an enormous crypt complex, where there reside thousands of inert Deathless, who have taken the "Black Shard" option. Technically, the military has no political power, and receives orders from the monarchy directly, but they do have significant social influence.
 ##### The Black Shard
-This social program is nominally meant to help uplift families, but is a large driver of the size of the Thell military.  An individual pledges themselves to the Fist of Thellonde, and is willingly turned deathless.  They then inter themselves in the crypts, setting aside the black shard within reach, but not within touch.  The family draws a stipend from the "work" of the resting Deathless, and the deathless awaits the call of battle.
+This social program is nominally meant to help uplift families, but is a large driver of the size of the Thell military.  An individual pledges themselves to the Fist of Thellonde, and is willingly turned deathless.  They then inter themselves in the crypts, setting aside the black [[Elemental Crystal]] shard within reach, but not within touch.  The family draws a stipend from the "work" of the resting Deathless, and the deathless awaits the call of battle.
 
 ### Religion
 

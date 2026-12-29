@@ -1,0 +1,222 @@
+{
+  "main": {
+    "id": "b81afd0170b2479a",
+    "type": "split",
+    "children": [
+      {
+        "id": "bc8691ae6b79768c",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "726aefe89a73e1e4",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Countries/Void Below.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "Void Below"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "1c8ad70da331836c",
+    "type": "split",
+    "children": [
+      {
+        "id": "717b9e07edaa149a",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "7ab02ffd5e173478",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "380f6f76aea76243",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "byRelevance"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "4b28884b84b1cc33",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "50ae8aed9d4efb63",
+    "type": "split",
+    "children": [
+      {
+        "id": "bf3bc81f60ab4870",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "5c957c1d73f62fb0",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Countries/Void Below.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks"
+            }
+          },
+          {
+            "id": "aa367518ac96013d",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Countries/Void Below.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links"
+            }
+          },
+          {
+            "id": "57c04973e2a372c5",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "2038d05019a89a5c",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "eff87cf3739a60de",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Countries/Void Below.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false
+    }
+  },
+  "active": "726aefe89a73e1e4",
+  "lastOpenFiles": [
+    "Countries/Thellonde.md",
+    "People/Deathless.md",
+    "Countries/Pyrrhus.md",
+    "Setting Features/Arcadian Timeline.md",
+    "Countries/Frostlands.md",
+    "Countries/Celestia.md",
+    "Countries/Brunhild.md",
+    "Countries/Acid Wastes.md",
+    "Events/People's Rebellion.md",
+    "Religion/The Gods.md",
+    "Religion/Yrrasil.md",
+    "Religion/Pyros.md",
+    "Religion/Imera.md",
+    "Religion/Etos.md",
+    "Religion/Artrix.md",
+    "Technology/firestone.md",
+    "Technology/Chargestone.md",
+    "Technology/Airship.md",
+    "Pictures/PyrrhusAirship.jpg",
+    "Pictures/FlyByNight.jpg",
+    "index.md",
+    "commentary/above the table note.md",
+    "People/Catfolk.md",
+    "Countries/Void Below.md",
+    "Setting Features/Arcadian Calendar.md"
+  ]
+}
