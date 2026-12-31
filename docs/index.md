@@ -44,7 +44,7 @@ Celestia is the country of the gods and of religion. One of the more metropolita
 
 The frostlands are made up of not so much islands as glaciers or icebergs.  The blue icy elemental crystal causes nearly constant snowfall in the frostlands, snow that almost never melts.  This accumulation requires the people of these lands to have to take significant action in order to keep from being inundated.  Only recently have the tribes of the frostlands began unifying under a single banner.  Homes and buildings in the Frostlands are primarily wooden construction, with leather or hide wrappings to keep the heat in.
 
-### [[Hollows]]
+### [[The Hollows]]
 - **Element**: Psychic
 - **Associated Color**: Orange
 - **People:** Varied
@@ -52,6 +52,15 @@ The frostlands are made up of not so much islands as glaciers or icebergs.  The 
 - **Government:** None
 
 Until very recently, The Hollows was largely inaccessible due to a persistent psychic storm that blanketed the area influenced by the Orange crystal.  This effect, it turned out, was due to an eldritch monstrosity that had taken the area as a lair.  At the end of the [[100-hours war]], the death of the monstrosity ended the storm.  The repercussions of the war and the monstrosity are still being felt here, but the previously isolated population is recovering, and the location is a favorite for researchers and adventurers.
+
+### [[New Barantheon]]
+- **Element**: Sonic
+- **Associated Color**: Clear
+- **People:** None
+- **Terrain:** Windswept Plains, Mountain Forests 
+- **Government:** None
+
+Previously, New Barantheon was a vast area of cyclones, high winds, flying debris, and other dangers. Caused by the instantaneous destruction of (Old) Barantheon in what became known as the [[Calamity Event]], the Thundering Storm, as it was known, was an unnavigable area of sky that had to  be avoided at all costs.  Recently, at the event which has become known as the [[Rectification]] in 1287, a continent has (re)taken it's place.  The storm was replaced with what seems to be an approximately reconstruction of The continent of Barantheon at the time of it's destruction in the Calamity Event.  New Barantheon is a strange, warped place where Arcadian scholars and explorers have descended to research both the new lands, and the strange, half-formed relics of a past civilization.
 
 ### [[Pyrrhus]]
 - **Element**: Fire
@@ -79,15 +88,6 @@ Silvius is a dense jungle, full of predatory animals, poisonous and carnivorous 
 - **Government:** Monarchy
 
 Thellonde is a powerful elvish kingdom that lives in a land where the dead occasionally rise from their graves if not properly handled. The people here are known as skilled craftsmen and artists, using their long lives to perfect their crafts. Thellonde claims to have "conquered death", with the ritual that allows them to raise the honored dead as [[deathless]]. These deathless retain their personality and selves, but do not age. Thellonde can raise a significant army at a moments notice though the use of these deathless, making them possibly the most militarily powerful nation in Arcadia.
-
-### [[The Thundering Storm]]
-- **Element**: Sonic
-- **Associated Color**: Clear
-- **People:** None
-- **Terrain:** Small islands, rocky
-- **Government:** None
-
-The Thundering Storm is a vast area of cyclones, high winds, flying debris, and other dangers. There are a few settlement worthy islands on the borders of the Storm, and they are almost all populated by pirates, brigands, and other lowlifes. No country claims the thundering storm, as even if there were valuable resources here, it would be difficult to extract them.  There was once a continent and powerful empire here, before the [[Calamity Event]] changed things.
 
 ### [[Xelsoan]]
 - **Element**: Gravity, Force
