@@ -1,14 +1,16 @@
 
-Until very recently, The Hollows was largely inaccessible due to a persistent psychic storm that blanketed the area influenced by the Orange crystal.  This effect, it turned out, was due to an eldritch monstrosity that had taken the area as a lair.  At the end of the [[100-hours war]], the death of the monstrosity ended the storm.  The repercussions of the war and the monstrosity are still being felt here, but the previously isolated population is recovering, and the location is a favorite for researchers and adventurers.
+Until very recently, The Haven was known as The Hollows - a psychic maelstrom, inaccessible to the outside world.  Inside, a monstrosity native to an outer plane farmed people like livestock.  The monstrosity's designs on world domination would be it's downfall, as the [[100-hours war]] led to the death of the creature, the end of the maelstrom, and the release of all the people who lived there.
+
+In the years since, the people who live here have banded together to make something out of their lives and form a real community.  Helpfully, the adventurers and scholars who have been visiting to plunder the depths of the monster's lair and learn about what transpired there pay for access, as well as room and board while they're there
 
 
-| Basic Stats           |                       |
-| --------------------- | --------------------- |
-| **Capital**           | N/A                   |
-| **Demonym**           | Pyrrhan               |
-| **Government System** | Hereditary Monarchy   |
-| **Head of State**     | [[Alexandre Sinter]]  |
-| **Exports**           | [[Firestone]], Metals |
-| **Imports**           | Food, Wood            |
-| Crystal Color         | Red                   |
-| Element               | Fire                  |
+| Basic Stats           |                           |
+| --------------------- | ------------------------- |
+| **Capital**           | N/A                       |
+| **Demonym**           | Havener                   |
+| **Government System** | Direct Democracy          |
+| **Head of State**     | N/A                       |
+| **Exports**           | Research, Strange Objects |
+| **Imports**           | Food, Building Supplies   |
+| Crystal Color         | Orange                    |
+| Element               | Psychic                   |

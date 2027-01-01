@@ -49,7 +49,7 @@ The frostlands are made up of not so much islands as glaciers or icebergs.  The 
 - **Associated Color**: Orange
 - **People:** Varied
 - **Terrain:** Rolling Hills, Ruined Metropolis
-- **Government:** None
+- **Government:** Democracy
 
 Until about 50 years ago, The Haven was known as The Hollows and was largely inaccessible due to a persistent psychic storm that blanketed the area influenced by the Orange crystal.  This effect, it turned out, was due to an eldritch monstrosity that had taken the area as a lair.  At the end of the [[100-hours war]], the death of the monstrosity ended the storm.  With the death of the monstrosity, the previously oppressed people who lived here worked together to forge something positive out of their situation.  The people of The Haven are a fledgling people, trying to eke out an existence in the ruins of a monster's lair.
 
@@ -74,7 +74,7 @@ Pyrrhus is a mountainous, desert island with a large, active volcano at the cent
 ### [[Silvius]]
 - **Element**: Poison
 - **Associated Color**: Green
-- **People:** Wode Elves
+- **People:** Elves
 - **Terrain:** Dense Forest
 - **Government:** Constitutionally Limited Monarchy
 

@@ -1,0 +1,5 @@
+Created during the [[Rectification]] in 1287, this new continent is a vast, unexplored land full of strange ruins and unknown creatures.  Truly, New Barantheon may be poorly named - it does not appear to be "new" so much as a reconstruction of [[Old Barantheon]].  It generally matches the surviving maps of Old Barantheon, but it appears to have been warped and changed as it was re-created.  
+
+Cities exist where they should be, but appear strangely smeared and unreal.  The first scholar to visit the reconstructed old capital of Baranthia thus:  "It is as if the city was created by someone who had only heard descriptions of what a city looked like".  It is roughly the same for the plant and animal life, as well.  Strange, imperfect replicas of what was.
+
+The only settlement of any size in new Barantheon is [[Thunderport]].  It's a beachhead port on the Northwest coast.  It's a gathering of adventurers, explorers, and the merchants that always show up anytime adventurers gather.  
