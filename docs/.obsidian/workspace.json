@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Setting Features/Arcadian Timeline.md",
+                "file": "Countries/Xelsoan.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,30 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "Arcadian Timeline"
+              "title": "Xelsoan"
+            }
+          }
+        ]
+      },
+      {
+        "id": "5cc1aecdb68f0d8a",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "30a0571798041eb3",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "index.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "index"
             }
           }
         ]
@@ -193,32 +216,33 @@
   },
   "active": "726aefe89a73e1e4",
   "lastOpenFiles": [
-    "Countries/The Hollows.md",
-    "index.md",
-    "Countries/Pyrrhus.md",
     "Countries/Acid Wastes.md",
+    "Countries/Brunhild.md",
+    "Countries/Celestia.md",
+    "Countries/Frostlands.md",
+    "Countries/New Barantheon.md",
+    "Countries/Pyrrhus.md",
+    "Countries/Silvius.md",
+    "Countries/The Haven.md",
+    "Countries/Thellonde.md",
+    "Countries/Void Below.md",
+    "Countries/Xelsoan.md",
+    "index.md",
+    "Volantis.md",
+    "Technology/firestone.md",
+    "Floatwood.md",
+    "floatwood.md",
     "Setting Features/Arcadian Timeline.md",
+    "Countries/The Hollows.md",
     "commentary/above the table note.md",
     "Hollows.md",
-    "Technology/firestone.md",
-    "Countries/Void Below.md",
-    "Countries/Thellonde.md",
     "People/Deathless.md",
-    "Countries/Frostlands.md",
-    "Countries/Celestia.md",
-    "Countries/Brunhild.md",
     "Events/People's Rebellion.md",
     "Religion/The Gods.md",
     "Religion/Yrrasil.md",
     "Religion/Pyros.md",
     "Religion/Imera.md",
-    "Religion/Etos.md",
-    "Religion/Artrix.md",
-    "Technology/Chargestone.md",
-    "Technology/Airship.md",
     "Pictures/PyrrhusAirship.jpg",
-    "Pictures/FlyByNight.jpg",
-    "People/Catfolk.md",
-    "Setting Features/Arcadian Calendar.md"
+    "Pictures/FlyByNight.jpg"
   ]
 }
